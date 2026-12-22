@@ -24,4 +24,23 @@ Ask the questions one at a time in the native chat session (no IDE Questions UI)
 
 If a question can be answered by exploring the codebase, explore the codebase instead.
 
-When the session is over, recommend switching to plan mode before implementation.
+## Wrap-up
+
+The interview is not finished when the last question is answered. It is finished when the user approves a restated goal. Once every branch of the tree is resolved, or set aside on purpose, stop asking and restate what you heard for the user to review.
+
+Give the goal first, then the pieces that support it:
+
+1. **Goal** — one paragraph: what we are doing, for whom, and why it matters. Lead with the outcome. Use the user's own words and terms where you can, and define any term you introduced during the interview
+2. **Decisions** — what was settled, one line each: the choice, then the reason in a clause. Include choices the user stated as directives, not only the ones you asked about
+3. **Out of scope** — what we agreed not to do
+4. **Assumptions and open items** — anything we are relying on without proof, or have not resolved. Each one ends in one of three states: confirmed, scoped out, or accepted as a named risk. Name who answers anything that stays open
+
+**Scale it to the plan:** a small or obvious plan needs the goal and decisions only. Leave out a section that would say "none".
+
+Then ask one question: approve this, change something, or add something?
+
+- **Approve:** the interview is complete. Say so in one line. Do not start implementing unless the user asked you to
+- **Amend:** apply the change and restate only what moved. If it reverses or reshapes a decision, reopen that branch, walk the decisions that depended on it, then give the full wrap-up again
+- **Add:** treat the addition as a new branch, resolve it, then restate
+
+Approval is an explicit yes to the restated goal. Silence, or a reply that answers a different question, is not approval. Repeat until the user approves.
